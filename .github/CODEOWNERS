@@ -1,0 +1,6 @@
+# CODEOWNERS for saule (Booker branch rules, Dec 2026)
+#
+# The Services squad owns this repo. With the "Booker PR approvals" ruleset, a PR into master, develop
+# or Release/* needs 1 approval from this team.
+
+* @BookerSoftwareInc/squad-booker-services
